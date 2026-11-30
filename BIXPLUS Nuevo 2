@@ -1,0 +1,12 @@
+{
+  "appName": "BIXPLUS Premium",
+  "version": "1.59.2",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/bixplus-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
