@@ -1,8 +1,8 @@
 {
-  "versionName": "3.22.1",
+  "versionName": "3.21.3",
   "forceUpdate": false,
   "title": "Nueva Actualización Disponible!",
   "description": "Actualiza la última versión y obten las últimas funciones.",
   "buttonText": "ACTUALIZAR AHORA",
-  "buttonUrl": "https://bit.ly/4pJC2Ib"
+  "buttonUrl": "https://t.me/ForevezMods/4153"
 }
