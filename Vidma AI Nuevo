@@ -1,0 +1,12 @@
+{
+  "appName": "Vidma Pro",
+  "version": "2.26.0",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/vidma-ai-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Pro Desbloqueado",
+ "Sin anuncios"
+ ]
+}
