@@ -1,0 +1,12 @@
+{
+  "appName": "Quizlet Premium",
+  "version": "10.61",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/quizlet-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
