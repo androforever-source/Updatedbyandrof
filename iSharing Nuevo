@@ -1,0 +1,12 @@
+{
+  "appName": "iSharing Premium",
+  "version": "12.4.1.4",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/isharing-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
