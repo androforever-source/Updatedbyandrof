@@ -1,0 +1,12 @@
+{
+  "appName": "Vyapar Premium",
+  "version": "32.3.3",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/vyapar-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
