@@ -1,0 +1,12 @@
+{
+  "appName": "Movie Plus Premium",
+  "version": "17.5",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/movie-plus-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
