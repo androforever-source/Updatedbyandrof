@@ -1,0 +1,12 @@
+{
+  "appName": "Windy.app Premium",
+  "version": "90.0.1",
+  "forceUpdate": true,
+  "updateUrl": "https://bit.ly/4cvx1OR",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
