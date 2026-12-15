@@ -1,0 +1,12 @@
+{
+  "appName": "Moises Premium",
+  "version": "2.122.0",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/moises-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
