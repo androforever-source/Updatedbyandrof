@@ -1,0 +1,12 @@
+{
+  "appName": "iFake Premium",
+  "version": "20.7.9",
+  "forceUpdate": true,
+  "updateUrl": "https://bit.ly/4nJLSJU",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
