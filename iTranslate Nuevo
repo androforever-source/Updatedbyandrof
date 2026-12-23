@@ -1,0 +1,12 @@
+{
+  "appName": "iTranslate Nuevo",
+  "version": "7.1.0",
+  "forceUpdate": true,
+  "updateUrl": "https://bit.ly/4w5CZ25",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Pro Desbloqueado",
+ "Sin anuncios"
+ ]
+}
