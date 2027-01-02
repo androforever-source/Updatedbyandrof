@@ -1,0 +1,12 @@
+{
+  "appName": "Avast Mobile Security Premium",
+  "version": "25.17.3",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/avast-antivirus-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
