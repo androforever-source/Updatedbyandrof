@@ -1,0 +1,12 @@
+{
+  "appName": "ESET Mobile Security Premium",
+  "version": "11.0.18.0",
+  "forceUpdate": true,
+  "updateUrl": "https://androforever.com/eset-mobile-premium-apk/",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "Version Premium Desbloqueado",
+ "Sin anuncios"
+ ]
+}
